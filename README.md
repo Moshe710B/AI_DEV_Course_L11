@@ -1,25 +1,29 @@
 # Gaussian Distribution - 3 Groups Visualization
 
-This project generates and visualizes three Gaussian (normal) distributions with shared samples, demonstrating overlap between different statistical groups.
+This project generates and visualizes three 2D Gaussian (normal) distributions with shared samples, demonstrating overlap between different statistical groups in a 2D coordinate space.
 
 ![Gaussian 3 Groups Visualization](gaussian_3groups.png)
 
 ## Overview
 
-The code creates three groups of normally distributed data points, where each group has:
-- **2000 total samples**
+The code creates three groups of 2D normally distributed data points, where each group has:
+- **2000 total samples** (6000 total across all groups)
 - **667 shared samples** (identical across all 3 groups)
 - **1333 unique samples** (specific to each group)
-- **Different mean and standard deviation** parameters
+- **Different center positions** in 2D space
+- **Same standard deviation** for all groups (σ=1.5)
+
+Each point has both X and Y coordinates that follow a Gaussian distribution, creating distinct clusters in 2D space.
 
 ## Features
 
-- Generates three Gaussian distributions with different parameters
-- Creates a scatter plot visualization showing all data points
+- Generates three 2D Gaussian distributions with different center positions
+- Creates a scatter plot visualization showing all data points in 2D space
 - Color-codes each group for easy identification
+- Marks the center of each cluster with a large "X" marker
 - Saves visualization as a high-resolution PNG image
-- Exports all data points to CSV files for further analysis
-- Displays statistical summary of each group
+- Exports all data points (X, Y coordinates) to CSV files for further analysis
+- Displays statistical summary of each group (mean and std for both X and Y)
 
 ## Requirements
 
@@ -39,11 +43,11 @@ python gaussian_3groups.py
 
 ## Group Parameters
 
-| Group | Color | Mean (μ) | Standard Deviation (σ) |
-|-------|-------|----------|------------------------|
-| Group 1 | Blue | 0 | 1.0 |
-| Group 2 | Red | 5 | 1.5 |
-| Group 3 | Green | 10 | 2.0 |
+| Group | Color | Center Position (μx, μy) | Standard Deviation (σ) |
+|-------|-------|--------------------------|------------------------|
+| Group 1 | Blue | (-2, -2) | 1.5 |
+| Group 2 | Red | (2, 2) | 1.5 |
+| Group 3 | Green | (5, -2) | 1.5 |
 
 ## Output Files
 
